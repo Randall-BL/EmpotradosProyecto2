@@ -78,6 +78,8 @@ La aplicación es la de `sw/niosv/src` (`scripts/update-sw.sh` sin `APP`). Sin t
 ya están verificadas con `tests/test_app.c` (PC) y `sim/questa/tb_player.sv` (Nios V);
 aquí se confirma con la SD, el códec y el tiempo real.
 
+**Evidencia en video:** [Demostración de funcionamiento en FPGA](https://drive.google.com/file/d/1sdeMkJ8mqRp3Ouva9UNYDCKKKSeTKPdz/view?usp=sharing).
+
 | ID | Pasos | Resultado esperado | Resultado |
 |---|---|---|---|
 | IN-07 | Arrancar con la SD. Con la lista detenida: KEY3, KEY2, KEY2 (desde la 1), KEY3. KEY0 para reproducir; KEY3 y KEY2 mientras suena; KEY0 pausa y reanuda; KEY1 stop. Dejar que termine una canción. | Mientras el HPS arranca: "Esperando al HPS...". Luego canción 01 / N en pantalla y HEX5..HEX4. Siguiente/anterior dan la vuelta (01 ↔ N). KEY0 enciende LEDR7 y suena; pausa: LEDR8, silencio y el tiempo se detiene; stop: tiempo 00:00, LEDR7/8 apagados. Al terminar una canción empieza la siguiente sola. | **Parcial** (12 nov 2026): con la SD, KEY0 reproduce, KEY3/KEY2 cambian de canción, KEY1 detiene y los filtros responden a SW0/SW1/SW2 (el eco de 50 ms se oye con SW2 solo). Falta revisar la pantalla y el avance automático al final de una canción. |

@@ -919,7 +919,7 @@ DSP (5 %) dejan espacio de sobra para el ecualizador opcional.
 | SoC | `tb_ciclos` | Costo por muestra en el Nios V/m | Datos de 3.3 |
 | SoC | `tb_player` | Reproductor completo con el modelo del HPS: navegación, dos vueltas, pausa, stop, filtros | PASS; ≤ 2.2 ms, 0 subdesbordes |
 | PC | `test_wav` … `test_app` (11 programas) | Parser (26 WAV), FSM, cola, protocolo, remuestreo, productor del HPS, lazo con mocks | PASS |
-| Tarjeta | Arranque, controles, filtros, volumen, VGA, dos vueltas | Procedimiento de `docs/pruebas-tarjeta.md` | Arranque < 5 s; dos vueltas sin cortes |
+| Tarjeta | Arranque, controles, filtros, volumen, VGA, dos vueltas | Procedimiento de `docs/pruebas-tarjeta.md` | Arranque < 5 s; dos vueltas sin cortes ([video](https://drive.google.com/file/d/1sdeMkJ8mqRp3Ouva9UNYDCKKKSeTKPdz/view?usp=sharing)) |
 
 Salida completa de cada prueba: `docs/verificacion/`. Todo se corre con
 `scripts/test-all.sh` (o `make test`, `make sim`, `make lint` en el contenedor). La CI
